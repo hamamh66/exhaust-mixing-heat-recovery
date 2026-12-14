@@ -2,9 +2,8 @@ cff-version: 1.2.0
 message: "Please cite this version when using the software."
 title: "How exhaust mixing limits waste heat recovery in air-cooled data centers — Reproducibility software"
 type: software
-version: "1.0.0"
+version: "2.0.0"
 license: MIT
-doi: "10.5281/zenodo.25206799"
 repository-code: "https://github.com/hamamh66/exhaust-mixing-heat-recovery"
 authors:
   - family-names: Alsharabi

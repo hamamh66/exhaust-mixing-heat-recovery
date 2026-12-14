@@ -61,15 +61,12 @@ plot.save()
 pd.DataFrame(rows,columns=['site','threshold_K','separate_W','rack_W','mixed_W']).to_csv('curves.csv',index=False)
 res=pd.DataFrame(tests,columns=['site','scenario','quantity','p05','p50','p95'])
 res.to_csv('stress.csv',index=False);print(res.round(2).to_string(index=False))
-# Check a fixed-conductance flow model against a grid and compute the heat pump break-even allowance.
+# Check a fixed-conductance flow model against a grid.
 for N in [.25,.5,1.,2.,4.]:
     for lam in np.linspace(0,1.4,71):
         f=np.linspace(.5,2.,1501)
         y=-np.expm1(-N/f)*np.maximum(1-lam*f,0)
         assert (np.diff(y)<=1e-12).all()
-for I in [.2,.4,.6,.8]:
-    print('grid, max incremental auxiliary kWe per kWh/h useful',I,.202/(.9*I)-1/4.2214)
-print('incremental CO2 savings',np.negative(np.diff([902.8577,901.3411,901.2732,891.2730])))
 # Integrated threshold loss. Exact 1-D dynamic programming and exhaustive two-way cross-check.
 from itertools import product
 def groups(p,c,K):
