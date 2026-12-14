@@ -2,21 +2,9 @@ cff-version: 1.2.0
 message: "Please cite this version when using the software."
 title: "Exhaust mixing and waste heat recovery in data centers — Reproducibility software"
 type: software
-version: "3.1.0"
+version: "3.0.0"
 license: MIT
 repository-code: "https://github.com/hamamh66/exhaust-mixing-heat-recovery"
 authors:
-  - family-names: Alsharabi
-    given-names: Naif A.
-  - family-names: Zayoud
-    given-names: Rahma
-  - family-names: Mazhar
-    given-names: Tehseen
-  - family-names: Guizani
-    given-names: Sghaier
-  - family-names: Alalwan
-    given-names: Asem I.
-  - family-names: Elmannai
-    given-names: Hela
   - family-names: Hamam
     given-names: Habib
