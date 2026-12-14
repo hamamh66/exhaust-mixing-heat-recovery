@@ -121,6 +121,107 @@ table   25    112  0.030195  0.950993
         75    141  0.024821  0.987752
         100   142  0.048664  0.990309
 
+{'weights': 'table', 'load': 25, 'blocks': 151, 'area_winner': '{5}', 'area_avoided_pct': np.float64(81.71903270764382), 'rack2_avoided_pct': np.float64(9.512122058772702), 'peak_winner': '{5}', 'peak_mixed_K': np.float64(0.28557667500432066), 'peak_best_K': np.float64(0.10274568651520963), 'peak_avoided_pct': np.float64(64.0216812127058), 'peak_rack5_avoided_pct': np.float64(64.0216812127058), 'peak_rack2_avoided_pct': np.float64(17.529172740960774), 'blocks_rack5_optimal': 151, 'fixed_rack5_vs_block_oracle_pct': np.float64(100.0), 'radius_K_p10': np.float64(0.2073166631581058), 'radius_K_median': np.float64(0.2682800137846619), 'radius_K_min': np.float64(0.10268283503325454), 'single_block_survey_rack5_share': np.float64(1.0)}
+{'weights': 'table', 'load': 50, 'blocks': 128, 'area_winner': '{5}', 'area_avoided_pct': np.float64(93.0474327632504), 'rack2_avoided_pct': np.float64(17.2646457295113), 'peak_winner': '{5}', 'peak_mixed_K': np.float64(0.45388738422875724), 'peak_best_K': np.float64(0.09167199483267965), 'peak_avoided_pct': np.float64(79.80292072042316), 'peak_rack5_avoided_pct': np.float64(79.80292072042316), 'peak_rack2_avoided_pct': np.float64(20.77118915483449), 'blocks_rack5_optimal': 128, 'fixed_rack5_vs_block_oracle_pct': np.float64(100.0), 'radius_K_p10': np.float64(0.46405279073378625), 'radius_K_median': np.float64(0.5354283830585149), 'radius_K_min': np.float64(0.3493966092176667), 'single_block_survey_rack5_share': np.float64(1.0)}
+{'weights': 'table', 'load': 75, 'blocks': 147, 'area_winner': '{5}', 'area_avoided_pct': np.float64(95.37973988714046), 'rack2_avoided_pct': np.float64(17.184672791383946), 'peak_winner': '{5}', 'peak_mixed_K': np.float64(0.5633704974310074), 'peak_best_K': np.float64(0.1021949692128864), 'peak_avoided_pct': np.float64(81.86007792759833), 'peak_rack5_avoided_pct': np.float64(81.86007792759833), 'peak_rack2_avoided_pct': np.float64(20.199014187718078), 'blocks_rack5_optimal': 147, 'fixed_rack5_vs_block_oracle_pct': np.float64(100.0), 'radius_K_p10': np.float64(0.6598098988333179), 'radius_K_median': np.float64(0.7085953365950701), 'radius_K_min': np.float64(0.5704355297970637), 'single_block_survey_rack5_share': np.float64(1.0)}
+{'weights': 'table', 'load': 100, 'blocks': 430, 'area_winner': '{5}', 'area_avoided_pct': np.float64(96.3283659344393), 'rack2_avoided_pct': np.float64(18.444406033545658), 'peak_winner': '{5}', 'peak_mixed_K': np.float64(0.682971358472017), 'peak_best_K': np.float64(0.11284256568938425), 'peak_avoided_pct': np.float64(83.47770162106912), 'peak_rack5_avoided_pct': np.float64(83.47770162106912), 'peak_rack2_avoided_pct': np.float64(20.81177723070622), 'blocks_rack5_optimal': 430, 'fixed_rack5_vs_block_oracle_pct': np.float64(100.0), 'radius_K_p10': np.float64(0.7840704377293064), 'radius_K_median': np.float64(0.8516485244358252), 'radius_K_min': np.float64(0.6985406539225344), 'single_block_survey_rack5_share': np.float64(1.0)}
+{'weights': 'equal', 'load': 25, 'blocks': 151, 'area_winner': '{5}', 'area_avoided_pct': np.float64(74.82186641554517), 'rack2_avoided_pct': np.float64(0.49758813429857646), 'peak_winner': '{4,5}', 'peak_mixed_K': np.float64(0.41220477233000297), 'peak_best_K': np.float64(0.18444675141805877), 'peak_avoided_pct': np.float64(55.25361087513214), 'peak_rack5_avoided_pct': np.float64(48.598287880296176), 'peak_rack2_avoided_pct': np.float64(3.062242782778879), 'blocks_rack5_optimal': 151, 'fixed_rack5_vs_block_oracle_pct': np.float64(100.0), 'radius_K_p10': np.float64(0.08469388893518595), 'radius_K_median': np.float64(0.14079527980134895), 'radius_K_min': np.float64(0.03276090331133659), 'single_block_survey_rack5_share': np.float64(1.0)}
+{'weights': 'equal', 'load': 50, 'blocks': 128, 'area_winner': '{5}', 'area_avoided_pct': np.float64(88.72837311851609), 'rack2_avoided_pct': np.float64(2.428725915794689), 'peak_winner': '{5}', 'peak_mixed_K': np.float64(0.591973288853405), 'peak_best_K': np.float64(0.19388961523012865), 'peak_avoided_pct': np.float64(67.24689797986088), 'peak_rack5_avoided_pct': np.float64(67.24689797986088), 'peak_rack2_avoided_pct': np.float64(4.301485219485446), 'blocks_rack5_optimal': 128, 'fixed_rack5_vs_block_oracle_pct': np.float64(100.0), 'radius_K_p10': np.float64(0.38460698563395557), 'radius_K_median': np.float64(0.4404249176921671), 'radius_K_min': np.float64(0.2814775048017658), 'single_block_survey_rack5_share': np.float64(1.0)}
+{'weights': 'equal', 'load': 75, 'blocks': 147, 'area_winner': '{5}', 'area_avoided_pct': np.float64(92.75289995509432), 'rack2_avoided_pct': np.float64(2.6483144795508706), 'peak_winner': '{5}', 'peak_mixed_K': np.float64(0.7309843093585036), 'peak_best_K': np.float64(0.19754371791695022), 'peak_avoided_pct': np.float64(72.97565551163329), 'peak_rack5_avoided_pct': np.float64(72.97565551163329), 'peak_rack2_avoided_pct': np.float64(4.184549536227089), 'blocks_rack5_optimal': 147, 'fixed_rack5_vs_block_oracle_pct': np.float64(100.0), 'radius_K_p10': np.float64(0.5708582196050357), 'radius_K_median': np.float64(0.6157695156569325), 'radius_K_min': np.float64(0.49862665785100696), 'single_block_survey_rack5_share': np.float64(1.0)}
+{'weights': 'equal', 'load': 100, 'blocks': 430, 'area_winner': '{5}', 'area_avoided_pct': np.float64(94.51718350982728), 'rack2_avoided_pct': np.float64(3.245093666261474), 'peak_winner': '{5}', 'peak_mixed_K': np.float64(0.8777226941938241), 'peak_best_K': np.float64(0.2145131752014095), 'peak_avoided_pct': np.float64(75.56025648870379), 'peak_rack5_avoided_pct': np.float64(75.56025648870379), 'peak_rack2_avoided_pct': np.float64(4.592880763519769), 'blocks_rack5_optimal': 430, 'fixed_rack5_vs_block_oracle_pct': np.float64(100.0), 'radius_K_p10': np.float64(0.7072710920196996), 'radius_K_median': np.float64(0.7621787676299938), 'radius_K_min': np.float64(0.5987832265737592), 'single_block_survey_rack5_share': np.float64(1.0)}
+
+ load  temperature_blocks  matched_blocks  front_median  front_range_median
+   25                 151             151      0.927881            0.414721
+   50                 128             125      0.917751            0.429450
+   75                 147             147      0.897901            0.424400
+  100                 430             430      0.900033            0.431415
+           hit     gain5  fraction5
+load f                             
+25   0.25   32  0.740744   1.000000
+     0.50   32  0.623997   0.960265
+     0.75   26  0.423675   0.006623
+50   0.25   32  0.894456   1.000000
+     0.50   32  0.832454   1.000000
+     0.75   32  0.687588   1.000000
+75   0.25   32  0.929275   1.000000
+     0.50   32  0.884580   1.000000
+     0.75   32  0.772465   1.000000
+100  0.25   32  0.943187   1.000000
+     0.50   32  0.906891   1.000000
+     0.75   32  0.811837   1.000000
+
+layout                   gain    Pa_0.6
+site H    temp phi                     
+AAU  100  60   0.45  0.503183  0.560649
+     250  60   0.45  0.483544  0.538768
+     500  60   0.45  0.000000  0.000000
+     1000 60   0.45  0.000000  0.000000
+     1500 60   0.45  0.000000  0.000000
+PSNC 100  60   0.45  3.194728  3.758503
+     250  60   0.45  2.883075  3.391853
+     500  60   0.45  2.248690  2.645517
+     1000 60   0.45  1.826381  2.148684
+     1500 60   0.45  1.711643  2.013698
+Grid error W 0.001169421127883652
+                            sum  count
+site optimized fan                    
+AAU  False     common        22    540
+               independent   24    540
+     True      common        94    540
+               independent  100    540
+PSNC False     common       209    540
+               independent  234    540
+     True      common       316    540
+               independent  342    540
+site   H  optimized  v  L   K  eta         fan  mask   gain   fan_W    net_W  chosen_W  viable
+ AAU 500      False  1  3 1.0  0.6 independent    15 0.0000  0.5921  -0.5921    0.0000       0
+ AAU 500      False  2  3 1.0  0.6 independent    15 0.0000  2.4322  -2.4322    0.0000       0
+ AAU 500      False  3  3 1.0  0.6 independent    15 0.0000  5.5753  -5.5753    0.0000       0
+ AAU 500      False  4  3 1.0  0.6 independent    15 0.0000 10.0592 -10.0592    0.0000       0
+ AAU 500       True  1  3 1.0  0.6 independent     1 1.0006  0.6006   0.4000    0.4000       1
+ AAU 500       True  2  3 1.0  0.6 independent     1 1.0006  2.4761  -1.4755    0.0000       0
+ AAU 500       True  3  3 1.0  0.6 independent     1 1.0006  5.6903  -4.6897    0.0000       0
+ AAU 500       True  4  3 1.0  0.6 independent     1 1.0006 10.2870  -9.2864    0.0000       0
+PSNC 500      False  1  3 1.0  0.6 independent   179 2.2487  0.5707   1.6780    1.6780      59
+PSNC 500      False  2  3 1.0  0.6 independent   179 2.2487  2.3549  -0.1063    0.0000       0
+PSNC 500      False  3  3 1.0  0.6 independent   179 2.2487  5.4150  -3.1663    0.0000       0
+PSNC 500      False  4  3 1.0  0.6 independent   179 2.2487  9.7937  -7.5450    0.0000       0
+PSNC 500       True  1  3 1.0  0.6 independent    72 5.4375  0.5694   4.8681    4.8681     118
+PSNC 500       True  2  3 1.0  0.6 independent    72 5.4375  2.3480   3.0895    3.0895      35
+PSNC 500       True  3  3 1.0  0.6 independent    72 5.4375  5.3967   0.0408    0.0408       1
+PSNC 500       True  4  3 1.0  0.6 independent    72 5.4375  9.7575  -4.3200    0.0000       0
+179 break-even 1.9554587666718222
+72 break-even 3.0110000495457205
+   mask     H  feasible      gain        net
+0   179   100      True  1.199693  -1.155253
+1   179   250      True  2.286234  -0.068712
+2   179   500      True  2.248690  -0.106256
+3   179  1000      True  0.000000  -2.354946
+4   179  1500      True  0.000000  -2.354946
+5    72   100      True  1.843598  -0.504364
+6    72   250      True  3.890213   1.542251
+7    72   500      True  5.437468   3.089506
+8    72  1000      True  1.885005  -0.462957
+9    72  1500      True -9.934277 -12.282239
+ speed criterion  feasible  mask  share  objective     100     250     500    1000    1500
+     1      mean     25033   183   0.26     2.5590  1.0314  2.8472  4.3498  2.6089  1.9578
+     1     worst     25033    72   0.68     1.2559  1.2559  3.2074  4.4236  2.1645  1.2568
+     2      mean     25033   183   0.26     0.7773 -0.7504  1.0655  2.5681  0.8272  0.1761
+     2     worst     25033    72   0.68    -0.5227 -0.5227  1.4288  2.6450  0.3859 -0.5218
+     3      mean     25033   183   0.26    -2.2777 -3.8053 -1.9895 -0.4869 -2.2278 -2.8789
+     3     worst     25033    72   0.68    -3.5715 -3.5715 -1.6199 -0.4037 -2.6628 -3.5705
+     4      mean     25033   183   0.26    -6.6484 -8.1761 -6.3603 -4.8576 -6.5985 -7.2496
+     4     worst     25033    72   0.68    -7.9323 -7.9323 -5.9807 -4.7645 -7.0236 -7.9313
+   speed criterion     lower     upper
+0      1      mean  2.559010  2.594894
+1      1     worst  1.255859  1.256887
+2      2      mean  0.777299  0.813183
+3      2     worst -0.522736 -0.521707
+4      3      mean -2.277696 -2.241812
+5      3     worst -3.571477 -3.570449
+6      4      mean -6.648417 -6.612533
+7      4     worst -7.932283 -7.931255
+
 
 table           gain1      gain8
 load                      
