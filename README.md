@@ -1,4 +1,4 @@
-# Exhaust mixing and heat recovery | Software v3.0.0
+# Exhaust mixing and heat recovery | Software v3.1.0
 
 Reproduction of the two-site calculations, measured-temperature comparison and heat-pump scenarios. Unzip and work from the folder containing run.py.
 
@@ -22,3 +22,5 @@ survey.py reads blocks.csv and inputs.csv and writes survey.csv: area- and peak-
 Version 3 adds survey.py, velocity.py and retrofit.py. Run the scripts through run.py to maintain dependencies. Verify the shipped SHA256SUMS before rebuilding. Raw temperature and speed files are not redistributed. Derived survey and velocity summaries use the same CC BY 4.0 source identified above. The point-speed ports 9, 10, 11, 8 and 16 are shown in Measurement_points_velocity_2.jpg. They do not measure the five rack flows.
 
 velocity.csv counts aligned blocks and summarizes front speeds. shares.csv records imposed rack flow factors and integrated rankings. thresholds.csv compares separate and common returns. roots.csv records the two-branch solutions. In retrofit.csv the mask indicates the best split even when net_W is negative, and chosen_W retains the common return if better. A mask is a binary integer with its least significant bit for the first input and the last input fixed outside group one. Use rack order 2 to 6 at AAU and inputs.csv position order at PSNC. UA_fraction and share refer to group one. All pressures are in Pa and power is in W. fixed_duty.csv holds the two 500 W layouts constant. fixed_grid.csv searches the five-duty designs. bounds.csv encloses the continuous best split, excluding the no-change option. Net.pdf is the net-power figure. Efficiency, duct geometry and heat-pump parameters are scenarios.
+
+Version 3.1 adds bound.py, which evaluates the closed-form screen for the compressor saving of any collector partition against every heat-pump scenario in pump.csv and writes bound.csv. Scripts from the superseded synthetic benchmark were removed from the repository; they remain available in the earlier tagged releases.
